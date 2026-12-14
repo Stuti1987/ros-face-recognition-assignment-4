@@ -1,6 +1,9 @@
 Assignment 4  for design of mechatronics systems
+
 Name: Stuti Gaurav Mathur
+
 ID: 9688
+
 the file is uploaded as a zip file and needs to be downloaded to access
 
 1- in terminal type:
